@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lịch trình cá nhân</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">🗓️ Lịch trình cá nhân (mẫu có sẵn dữ liệu)</div>
+      <div class="controls">
+        <div class="control">
+          <label for="weekSel">Tuần:</label>
+          <select id="weekSel"></select>
+        </div>
+        <div class="control" id="weekInfo">Bắt đầu: …</div>
+        <button id="todayBtn" class="primary">Về tuần hiện tại</button>
+      </div>
+    </header>
+
+    <div class="legend" id="legend"></div>
+
+    <div class="calendar-wrap">
+      <div class="grid" id="calendar"></div>
+    </div>
+
+    <div class="note">
+      Mẹo: Sửa dữ liệu trong file <code>app.js</code> (các mảng
+      <code>events</code>, <code>weeks</code>, <code>periods</code>) để đổi tên môn,
+      tuần áp dụng, tiết học, v.v…
+    </div>
+    <div class="footer">Made with ❤️ bằng HTML/CSS/JS — không dùng thư viện</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
